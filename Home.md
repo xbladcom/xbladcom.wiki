@@ -42,3 +42,7 @@ How to create
   * specific building in base
 
 So if by standard unit / battle you can get few point and by special mission you will get 200 and no other option to get it then it would be in practice the only method to unlock higher technology.
+
+## GeoScape
+
+World is a grid based (aprox 200x100) instead of Globe. Each tile has a biome. Each tile can be owned by a country. Tile may have a object like
