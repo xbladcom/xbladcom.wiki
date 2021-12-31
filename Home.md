@@ -13,5 +13,5 @@ Player unlocks technology similar way like in original game but instead of waiti
 How points are collected then ?
 * standard science buildings in base like Laboratory (standard human technology) or Prison (interrogation tech points)
 * collect from battlescape
-> * Sectoid corpse is worth 1 Sectoid tech point
-> * live Sectoid soldier 3, Live Sectoid Commander 25 
+  * Sectoid corpse is worth 1 Sectoid tech point
+  * live Sectoid soldier 3, Live Sectoid Commander 25 
